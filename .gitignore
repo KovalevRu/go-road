@@ -1,0 +1,25 @@
+# Go binaries, coverage & profiles
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+coverage.html
+bin/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs & local env
+*.log
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
